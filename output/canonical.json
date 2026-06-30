@@ -1,0 +1,1035 @@
+[
+  {
+    "candidate_id": null,
+    "full_name": "John M. Smith",
+    "emails": [
+      "john.smith@email.com"
+    ],
+    "phones": [
+      "5550101"
+    ],
+    "headline": "Software Engineer at Tech Solutions | 8+ years experience",
+    "skills": [
+      "Python",
+      "Java",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experience": [
+      {
+        "title": "Senior Software Engineer",
+        "company": "Tech Solutions Inc",
+        "duration": "2 years"
+      },
+      {
+        "title": "Software Engineer",
+        "company": "StartupXYZ",
+        "duration": "3 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "Stanford University",
+        "degree": "B.S.",
+        "field": "Computer Science"
+      }
+    ],
+    "provenance": {
+      "sources": [
+        "recruiter",
+        "linkedin"
+      ],
+      "merge_rules": {
+        "full_name": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "strategy": "merge_unique",
+          "deduplication": "case_insensitive",
+          "reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "field_provenance": {
+        "full_name": {
+          "field": "full_name",
+          "value": "John M. Smith",
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "recruiter",
+            "linkedin"
+          ],
+          "recruiter_value": "John Smith",
+          "linkedin_value": "John M. Smith",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": true,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "field": "headline",
+          "value": "Software Engineer at Tech Solutions | 8+ years experience",
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": null,
+          "linkedin_value": "Software Engineer at Tech Solutions | 8+ years experience",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "field": "emails",
+          "value": [
+            "john.smith@email.com"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "recruiter"
+          ],
+          "sources_available": [
+            "recruiter"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 1,
+          "linkedin_count": 0,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (1 items) and LinkedIn (0 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": true,
+          "linkedin_has_data": false,
+          "rule_reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "field": "phones",
+          "value": [
+            "5550101"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "recruiter"
+          ],
+          "sources_available": [
+            "recruiter"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 1,
+          "linkedin_count": 0,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (1 items) and LinkedIn (0 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": true,
+          "linkedin_has_data": false,
+          "rule_reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "field": "skills",
+          "value": [
+            "Python",
+            "Java",
+            "AWS",
+            "Docker",
+            "Kubernetes"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "linkedin"
+          ],
+          "sources_available": [
+            "linkedin"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 0,
+          "linkedin_count": 5,
+          "final_count": 5,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (0 items) and LinkedIn (5 items); removed 0 duplicates; final: 5",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "field": "experience",
+          "value": [
+            {
+              "title": "Senior Software Engineer",
+              "company": "Tech Solutions Inc",
+              "duration": "2 years"
+            },
+            {
+              "title": "Software Engineer",
+              "company": "StartupXYZ",
+              "duration": "3 years"
+            }
+          ],
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": [],
+          "linkedin_value": [
+            {
+              "title": "Senior Software Engineer",
+              "company": "Tech Solutions Inc",
+              "duration": "2 years"
+            },
+            {
+              "title": "Software Engineer",
+              "company": "StartupXYZ",
+              "duration": "3 years"
+            }
+          ],
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "field": "education",
+          "value": [
+            {
+              "school": "Stanford University",
+              "degree": "B.S.",
+              "field": "Computer Science"
+            }
+          ],
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": [],
+          "linkedin_value": [
+            {
+              "school": "Stanford University",
+              "degree": "B.S.",
+              "field": "Computer Science"
+            }
+          ],
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "match_rule": "name",
+      "match_reason": "Name similarity"
+    },
+    "overall_confidence": 0.8785714285714287
+  },
+  {
+    "candidate_id": null,
+    "full_name": "Sarah J. Johnson",
+    "emails": [
+      "sarah.johnson@email.com"
+    ],
+    "phones": [
+      "5550202"
+    ],
+    "headline": "Product Manager | Digital Strategy & Innovation",
+    "skills": [
+      "Product Strategy",
+      "Agile",
+      "Analytics",
+      "Leadership",
+      "Ux Design"
+    ],
+    "experience": [
+      {
+        "title": "Senior Product Manager",
+        "company": "Digital Innovations Ltd",
+        "duration": "1.5 years"
+      },
+      {
+        "title": "Product Manager",
+        "company": "E-Commerce Platforms Inc",
+        "duration": "4 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "Harvard Business School",
+        "degree": "MBA",
+        "field": "Business Administration"
+      },
+      {
+        "school": "University of California",
+        "degree": "B.A.",
+        "field": "Economics"
+      }
+    ],
+    "provenance": {
+      "sources": [
+        "recruiter",
+        "linkedin"
+      ],
+      "merge_rules": {
+        "full_name": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "strategy": "merge_unique",
+          "deduplication": "case_insensitive",
+          "reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "field_provenance": {
+        "full_name": {
+          "field": "full_name",
+          "value": "Sarah J. Johnson",
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "recruiter",
+            "linkedin"
+          ],
+          "recruiter_value": "Sarah Johnson",
+          "linkedin_value": "Sarah J. Johnson",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": true,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "field": "headline",
+          "value": "Product Manager | Digital Strategy & Innovation",
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": null,
+          "linkedin_value": "Product Manager | Digital Strategy & Innovation",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "field": "emails",
+          "value": [
+            "sarah.johnson@email.com"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "recruiter"
+          ],
+          "sources_available": [
+            "recruiter"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 1,
+          "linkedin_count": 0,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (1 items) and LinkedIn (0 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": true,
+          "linkedin_has_data": false,
+          "rule_reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "field": "phones",
+          "value": [
+            "5550202"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "recruiter"
+          ],
+          "sources_available": [
+            "recruiter"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 1,
+          "linkedin_count": 0,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (1 items) and LinkedIn (0 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": true,
+          "linkedin_has_data": false,
+          "rule_reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "field": "skills",
+          "value": [
+            "Product Strategy",
+            "Agile",
+            "Analytics",
+            "Leadership",
+            "Ux Design"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "linkedin"
+          ],
+          "sources_available": [
+            "linkedin"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 0,
+          "linkedin_count": 5,
+          "final_count": 5,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (0 items) and LinkedIn (5 items); removed 0 duplicates; final: 5",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "field": "experience",
+          "value": [
+            {
+              "title": "Senior Product Manager",
+              "company": "Digital Innovations Ltd",
+              "duration": "1.5 years"
+            },
+            {
+              "title": "Product Manager",
+              "company": "E-Commerce Platforms Inc",
+              "duration": "4 years"
+            }
+          ],
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": [],
+          "linkedin_value": [
+            {
+              "title": "Senior Product Manager",
+              "company": "Digital Innovations Ltd",
+              "duration": "1.5 years"
+            },
+            {
+              "title": "Product Manager",
+              "company": "E-Commerce Platforms Inc",
+              "duration": "4 years"
+            }
+          ],
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "field": "education",
+          "value": [
+            {
+              "school": "Harvard Business School",
+              "degree": "MBA",
+              "field": "Business Administration"
+            },
+            {
+              "school": "University of California",
+              "degree": "B.A.",
+              "field": "Economics"
+            }
+          ],
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": [],
+          "linkedin_value": [
+            {
+              "school": "Harvard Business School",
+              "degree": "MBA",
+              "field": "Business Administration"
+            },
+            {
+              "school": "University of California",
+              "degree": "B.A.",
+              "field": "Economics"
+            }
+          ],
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "match_rule": "name",
+      "match_reason": "Name similarity"
+    },
+    "overall_confidence": 0.8785714285714287
+  },
+  {
+    "candidate_id": null,
+    "full_name": "Michael Chen",
+    "emails": [
+      "m.chen@email.com"
+    ],
+    "phones": [
+      "5550303"
+    ],
+    "headline": "Data Scientist & ML Engineer | AI/ML Enthusiast",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Tensorflow",
+      "SQL",
+      "Statistics",
+      "Data Visualization"
+    ],
+    "experience": [
+      {
+        "title": "Senior Data Scientist",
+        "company": "Cloud Systems Corporation",
+        "duration": "1 year"
+      },
+      {
+        "title": "Data Scientist",
+        "company": "FinTech Solutions",
+        "duration": "5 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "MIT",
+        "degree": "M.S.",
+        "field": "Data Science"
+      },
+      {
+        "school": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Mathematics & Physics"
+      }
+    ],
+    "provenance": {
+      "sources": [
+        "recruiter",
+        "linkedin"
+      ],
+      "merge_rules": {
+        "full_name": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "strategy": "merge_unique",
+          "deduplication": "case_insensitive",
+          "reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "field_provenance": {
+        "full_name": {
+          "field": "full_name",
+          "value": "Michael Chen",
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "recruiter",
+            "linkedin"
+          ],
+          "recruiter_value": "Michael Chen",
+          "linkedin_value": "Michael Chen",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": true,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "field": "headline",
+          "value": "Data Scientist & ML Engineer | AI/ML Enthusiast",
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": null,
+          "linkedin_value": "Data Scientist & ML Engineer | AI/ML Enthusiast",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "field": "emails",
+          "value": [
+            "m.chen@email.com"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "recruiter"
+          ],
+          "sources_available": [
+            "recruiter"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 1,
+          "linkedin_count": 0,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (1 items) and LinkedIn (0 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": true,
+          "linkedin_has_data": false,
+          "rule_reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "field": "phones",
+          "value": [
+            "5550303"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "recruiter"
+          ],
+          "sources_available": [
+            "recruiter"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 1,
+          "linkedin_count": 0,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (1 items) and LinkedIn (0 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": true,
+          "linkedin_has_data": false,
+          "rule_reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "field": "skills",
+          "value": [
+            "Python",
+            "Machine Learning",
+            "Tensorflow",
+            "SQL",
+            "Statistics",
+            "Data Visualization"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "linkedin"
+          ],
+          "sources_available": [
+            "linkedin"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 0,
+          "linkedin_count": 6,
+          "final_count": 6,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (0 items) and LinkedIn (6 items); removed 0 duplicates; final: 6",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "field": "experience",
+          "value": [
+            {
+              "title": "Senior Data Scientist",
+              "company": "Cloud Systems Corporation",
+              "duration": "1 year"
+            },
+            {
+              "title": "Data Scientist",
+              "company": "FinTech Solutions",
+              "duration": "5 years"
+            }
+          ],
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": [],
+          "linkedin_value": [
+            {
+              "title": "Senior Data Scientist",
+              "company": "Cloud Systems Corporation",
+              "duration": "1 year"
+            },
+            {
+              "title": "Data Scientist",
+              "company": "FinTech Solutions",
+              "duration": "5 years"
+            }
+          ],
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "field": "education",
+          "value": [
+            {
+              "school": "MIT",
+              "degree": "M.S.",
+              "field": "Data Science"
+            },
+            {
+              "school": "UC Berkeley",
+              "degree": "B.S.",
+              "field": "Mathematics & Physics"
+            }
+          ],
+          "source": "linkedin",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "linkedin",
+          "confidence": 0.9,
+          "sources_available": [
+            "linkedin"
+          ],
+          "recruiter_value": [],
+          "linkedin_value": [
+            {
+              "school": "MIT",
+              "degree": "M.S.",
+              "field": "Data Science"
+            },
+            {
+              "school": "UC Berkeley",
+              "degree": "B.S.",
+              "field": "Mathematics & Physics"
+            }
+          ],
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "match_rule": "name",
+      "match_reason": "Name similarity"
+    },
+    "overall_confidence": 0.8785714285714287
+  },
+  {
+    "candidate_id": null,
+    "full_name": "Riya Shah",
+    "emails": [
+      "riya@example.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "headline": "Machine Learning Engineer",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "experience": null,
+    "education": null,
+    "provenance": {
+      "sources": [
+        "unstructured"
+      ],
+      "merge_rules": {
+        "full_name": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "strategy": "merge_unique",
+          "deduplication": "case_insensitive",
+          "reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "strategy": "merge_unique",
+          "deduplication": "normalized",
+          "reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "strategy": "prefer_source",
+          "preference": "linkedin",
+          "reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "field_provenance": {
+        "full_name": {
+          "field": "full_name",
+          "value": "Riya Shah",
+          "source": "unstructured",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "unstructured",
+          "confidence": 0.7,
+          "sources_available": [
+            "unstructured"
+          ],
+          "recruiter_value": null,
+          "linkedin_value": "Riya Shah",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn profiles typically have more complete and verified names"
+        },
+        "headline": {
+          "field": "headline",
+          "value": "Machine Learning Engineer",
+          "source": "unstructured",
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "unstructured",
+          "confidence": 0.7,
+          "sources_available": [
+            "unstructured"
+          ],
+          "recruiter_value": null,
+          "linkedin_value": "Machine Learning Engineer",
+          "decision_reason": "Preferred source (LinkedIn) has value",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "LinkedIn has professional headlines; recruiters rarely have this field"
+        },
+        "emails": {
+          "field": "emails",
+          "value": [
+            "riya@example.com"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "unstructured"
+          ],
+          "sources_available": [
+            "unstructured"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 0,
+          "linkedin_count": 1,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (0 items) and LinkedIn (1 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "Both sources may have valid email addresses; combine and deduplicate"
+        },
+        "phones": {
+          "field": "phones",
+          "value": [
+            "+919876543210"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "unstructured"
+          ],
+          "sources_available": [
+            "unstructured"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 0,
+          "linkedin_count": 1,
+          "final_count": 1,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (0 items) and LinkedIn (1 items); removed 0 duplicates; final: 1",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "Both sources may have different phone numbers; combine and deduplicate"
+        },
+        "skills": {
+          "field": "skills",
+          "value": [
+            "Machine Learning",
+            "Python",
+            "SQL",
+            "Docker"
+          ],
+          "strategy": "merge_unique",
+          "method": "combine_and_deduplicate",
+          "sources": [
+            "unstructured"
+          ],
+          "sources_available": [
+            "unstructured"
+          ],
+          "confidence": 0.85,
+          "recruiter_count": 0,
+          "linkedin_count": 4,
+          "final_count": 4,
+          "duplicates_removed": 0,
+          "decision_reason": "Merged unique values from recruiter (0 items) and LinkedIn (4 items); removed 0 duplicates; final: 4",
+          "recruiter_has_data": false,
+          "linkedin_has_data": true,
+          "rule_reason": "Combine skills from both sources; may have different skill lists"
+        },
+        "experience": {
+          "field": "experience",
+          "value": null,
+          "source": null,
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "unstructured",
+          "confidence": 0.0,
+          "sources_available": [],
+          "recruiter_value": [],
+          "linkedin_value": [],
+          "decision_reason": "Both sources empty",
+          "recruiter_has_data": false,
+          "linkedin_has_data": false,
+          "rule_reason": "LinkedIn has structured, detailed work history"
+        },
+        "education": {
+          "field": "education",
+          "value": null,
+          "source": null,
+          "strategy": "prefer_source",
+          "method": "prefer_linkedin",
+          "preference": "unstructured",
+          "confidence": 0.0,
+          "sources_available": [],
+          "recruiter_value": [],
+          "linkedin_value": [],
+          "decision_reason": "Both sources empty",
+          "recruiter_has_data": false,
+          "linkedin_has_data": false,
+          "rule_reason": "LinkedIn has comprehensive education information"
+        }
+      },
+      "match_rule": "none",
+      "match_reason": "No matching email, phone or name found"
+    },
+    "overall_confidence": 0.7899999999999999
+  }
+]

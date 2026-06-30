@@ -1,0 +1,106 @@
+[
+  {
+    "name": "John M. Smith",
+    "headline": "Software Engineer at Tech Solutions | 8+ years experience",
+    "experience": [
+      {
+        "title": "Senior Software Engineer",
+        "company": "Tech Solutions Inc",
+        "duration": "2 years"
+      },
+      {
+        "title": "Software Engineer",
+        "company": "StartupXYZ",
+        "duration": "3 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "Stanford University",
+        "degree": "B.S.",
+        "field": "Computer Science"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Java",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "linkedin_url": "https://linkedin.com/in/johnsmith"
+  },
+  {
+    "name": "Sarah J. Johnson",
+    "headline": "Product Manager | Digital Strategy & Innovation",
+    "experience": [
+      {
+        "title": "Senior Product Manager",
+        "company": "Digital Innovations Ltd",
+        "duration": "1.5 years"
+      },
+      {
+        "title": "Product Manager",
+        "company": "E-Commerce Platforms Inc",
+        "duration": "4 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "Harvard Business School",
+        "degree": "MBA",
+        "field": "Business Administration"
+      },
+      {
+        "school": "University of California",
+        "degree": "B.A.",
+        "field": "Economics"
+      }
+    ],
+    "skills": [
+      "Product Strategy",
+      "Agile",
+      "Analytics",
+      "Leadership",
+      "UX Design"
+    ],
+    "linkedin_url": "https://linkedin.com/in/sarahjohnson"
+  },
+  {
+    "name": "Michael Chen",
+    "headline": "Data Scientist & ML Engineer | AI/ML Enthusiast",
+    "experience": [
+      {
+        "title": "Senior Data Scientist",
+        "company": "Cloud Systems Corporation",
+        "duration": "1 year"
+      },
+      {
+        "title": "Data Scientist",
+        "company": "FinTech Solutions",
+        "duration": "5 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "MIT",
+        "degree": "M.S.",
+        "field": "Data Science"
+      },
+      {
+        "school": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Mathematics & Physics"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "SQL",
+      "Statistics",
+      "Data Visualization"
+    ],
+    "linkedin_url": "https://linkedin.com/in/michaelchen"
+  }
+]

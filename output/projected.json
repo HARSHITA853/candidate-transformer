@@ -1,0 +1,127 @@
+[
+  {
+    "name": "John M. Smith",
+    "headline": "Software Engineer at Tech Solutions | 8+ years experience",
+    "primary_email": "john.smith@email.com",
+    "primary_phone": "5550101",
+    "skills": [
+      "Python",
+      "Java",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experience": [
+      {
+        "title": "Senior Software Engineer",
+        "company": "Tech Solutions Inc",
+        "duration": "2 years"
+      },
+      {
+        "title": "Software Engineer",
+        "company": "StartupXYZ",
+        "duration": "3 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "Stanford University",
+        "degree": "B.S.",
+        "field": "Computer Science"
+      }
+    ],
+    "overall_confidence": 0.8785714285714287
+  },
+  {
+    "name": "Sarah J. Johnson",
+    "headline": "Product Manager | Digital Strategy & Innovation",
+    "primary_email": "sarah.johnson@email.com",
+    "primary_phone": "5550202",
+    "skills": [
+      "Product Strategy",
+      "Agile",
+      "Analytics",
+      "Leadership",
+      "Ux Design"
+    ],
+    "experience": [
+      {
+        "title": "Senior Product Manager",
+        "company": "Digital Innovations Ltd",
+        "duration": "1.5 years"
+      },
+      {
+        "title": "Product Manager",
+        "company": "E-Commerce Platforms Inc",
+        "duration": "4 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "Harvard Business School",
+        "degree": "MBA",
+        "field": "Business Administration"
+      },
+      {
+        "school": "University of California",
+        "degree": "B.A.",
+        "field": "Economics"
+      }
+    ],
+    "overall_confidence": 0.8785714285714287
+  },
+  {
+    "name": "Michael Chen",
+    "headline": "Data Scientist & ML Engineer | AI/ML Enthusiast",
+    "primary_email": "m.chen@email.com",
+    "primary_phone": "5550303",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Tensorflow",
+      "SQL",
+      "Statistics",
+      "Data Visualization"
+    ],
+    "experience": [
+      {
+        "title": "Senior Data Scientist",
+        "company": "Cloud Systems Corporation",
+        "duration": "1 year"
+      },
+      {
+        "title": "Data Scientist",
+        "company": "FinTech Solutions",
+        "duration": "5 years"
+      }
+    ],
+    "education": [
+      {
+        "school": "MIT",
+        "degree": "M.S.",
+        "field": "Data Science"
+      },
+      {
+        "school": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Mathematics & Physics"
+      }
+    ],
+    "overall_confidence": 0.8785714285714287
+  },
+  {
+    "name": "Riya Shah",
+    "headline": "Machine Learning Engineer",
+    "primary_email": "riya@example.com",
+    "primary_phone": "+919876543210",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "experience": null,
+    "education": null,
+    "overall_confidence": 0.7899999999999999
+  }
+]

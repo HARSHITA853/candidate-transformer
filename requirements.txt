@@ -1,0 +1,4 @@
+# Candidate Profile Transformer Requirements
+
+pandas>=2.0
+pytest>=7.4

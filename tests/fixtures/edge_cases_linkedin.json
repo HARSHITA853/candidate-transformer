@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Ava Brooks",
+    "headline": "",
+    "skills": ["Python", "SQL"],
+    "phones": ["bad-format"],
+    "emails": []
+  },
+  {
+    "name": "Ben Cole",
+    "headline": "Lead Designer",
+    "skills": ["Design", "Figma"],
+    "phones": [],
+    "emails": ["ben@example.com"]
+  },
+  {},
+  {
+    "name": "Cam Diaz",
+    "headline": "Data Scientist",
+    "skills": ["Python"],
+    "phones": [],
+    "emails": []
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "fields": [
+    {
+      "path": "full_name",
+      "type": "string",
+      "output_name": "name"
+    },
+    {
+      "path": "headline",
+      "type": "string",
+      "missing_value": "null"
+    },
+    {
+      "path": "emails[0]",
+      "type": "string",
+      "output_name": "primary_email",
+      "missing_value": "null"
+    },
+    {
+      "path": "phones[0]",
+      "type": "string",
+      "output_name": "primary_phone",
+      "missing_value": "omit"
+    },
+    {
+      "path": "skills",
+      "type": "array",
+      "missing_value": "null"
+    },
+    {
+      "path": "experience",
+      "type": "array",
+      "missing_value": "null"
+    },
+    {
+      "path": "education",
+      "type": "array",
+      "missing_value": "omit"
+    },
+    {
+      "path": "overall_confidence",
+      "type": "number",
+      "missing_value": "null"
+    }
+  ]
+}
